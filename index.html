@@ -1,0 +1,1122 @@
+<!doctype html>
+
+
+<html lang="it-IT" class="no-js">
+  <head>
+    <link rel="icon" type="image/png" href="images/O ICON SCONTORNATA.png"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+SC:wght@500&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+	<title>Omnicraft Network | Home </title>
+    <meta name="author" content="Omnicraft">
+    <meta name="keywords" content="Omnicraft, Omnicraft.it, Omnicraft Network, Omnicraft Minecraft, Omnicraft Server Minecraft">
+    <meta name="description" content="">		
+		
+	<!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  </head>
+  <link rel="icon" type="image/png" href="images/O ICON SCONTORNATA.png"/>      
+
+     <!--styles -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/font-awesome.css" rel="stylesheet">
+    <link href="js/owl-carousel/owl.carousel.css" rel="stylesheet">
+    <link href="js/owl-carousel/owl.theme.css" rel="stylesheet">
+    <link href="js/owl-carousel/owl.transitions.css" rel="stylesheet">
+    <link href="css/magnific-popup.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/animate.css" />
+    <link rel="stylesheet" href="css/etlinefont.css">
+    <link href="css/style.css" type="text/css"  rel="stylesheet"/>
+
+
+   <!-- The HTML5 shim, for IE6-8 support of HTML5 elements -->
+        <!--[if lt IE 9]>
+        <script src="js/html5shiv.js"></script>
+        <script src="js/respond.min.js"></script>
+        <![endif]-->
+    
+	<body  data-spy="scroll" data-target="#main-menu">
+
+   
+      
+   <!--Start Navigation-->
+		<header id="header">
+				<div class="container">
+					<div class="row">
+						<div class="col-sm-12">
+							<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-menu">
+								<span class="sr-only">Toggle navigation</span>
+								<span class="fa fa-bars"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+                            <!--Start Logo -->
+							<div class="logo-nav">
+								<a href="index.html">
+									<img src="images/O ICON SCONTORNATA.png" alt="logo"/>
+								</a>
+							</div>
+                            <!--End Logo -->
+							<div class="clear-toggle"></div>
+							<div id="main-menu" class="collapse scroll navbar-right">
+								<ul class="nav">
+                                
+									<li class="active"> <a href="#home">Home</a> </li>
+									
+									<li> <a href="staff.html">STAFF</a> </li>
+                                    
+                                    <li> <a href="https://www.omnicraft.it/bans/bans.php">BANS</a> </li>
+                                    
+                                     <li> <a href="#team">STORE</a> </li>
+                                   
+								    <li> <a href="/forum/forum.html">FORUM</a> </li>
+																		
+									<li> <a href="">CONTATTI</a></li>
+
+                                    <li><a href="#blog">BLOG</a></li>
+                                    
+										
+								</ul>
+							</div><!-- end main-menu -->
+						</div>
+					</div>
+				</div>
+			</header>
+    <!--End Navigation-->
+
+      
+        <!-- Start Slider  -->
+        <section id="home" class="home">
+             <div class="slider-overlay"></div>
+            <div class="flexslider">
+                <ul class="slides scroll">
+                    <li class="first">
+                        <div class="slider-text-wrapper">  
+                            <div class="container">
+                                <div class="big">Omnicraft Network </div>          
+                                <div class="small">Entra Subito!</div>
+                                <a href="#modalita" class="middle btn btn-white">CLICCA QUI</a>
+                            </div>       
+                        </div>
+                        <img src="images/2021-07-22_12.41.11.png" alt="">
+                    </li>
+                    
+                    <li class="secondary">
+                        <div class="slider-text-wrapper"> 
+                            <div class="container">                       
+                                <div class="big">Omnicraft Network</div>          
+                                <div class="small">Entra Subito!
+                                <div class="button1">
+                                
+                                <p>Copia questo indirizzo con il pulsante copia e incollalo all'interno della lista dei server</p></div>
+                                <input type="text" id="copyTarget" value="mc.omnircaft.it"> <button id="copyButton">COPIA</button><br>
+                                <script>document.getElementById("button1").addEventListener("click", function() {
+                                    copyToClipboard(document.getElementById("copyTarget"));
+                                    </script>
+                                    <script>
+                                    document.getElementById("copyButton").addEventListener("click", function() {
+    copyToClipboard(document.getElementById("copyTarget"));
+});
+
+function copyToClipboard(elem) {
+	  // create hidden text element, if it doesn't already exist
+    var targetId = "_hiddenCopyText_";
+    var isInput = elem.tagName === "INPUT" || elem.tagName === "TEXTAREA";
+    var origSelectionStart, origSelectionEnd;
+    if (isInput) {
+        // can just use the original source element for the selection and copy
+        target = elem;
+        origSelectionStart = elem.selectionStart;
+        origSelectionEnd = elem.selectionEnd;
+    } else {
+        // must use a temporary form element for the selection and copy
+        target = document.getElementById(targetId);
+        if (!target) {
+            var target = document.createElement("textarea");
+            target.style.position = "absolute";
+            target.style.left = "-9999px";
+            target.style.top = "0";
+            target.id = targetId;
+            document.body.appendChild(target);
+        }
+        target.textContent = elem.textContent;
+    }
+    // select the content
+    var currentFocus = document.activeElement;
+    target.focus();
+    target.setSelectionRange(0, target.value.length);
+    
+    // copy the selection
+    var succeed;
+    try {
+    	  succeed = document.execCommand("copy");
+    } catch(e) {
+        succeed = false;
+    }
+    // restore original focus
+    if (currentFocus && typeof currentFocus.focus === "function") {
+        currentFocus.focus();
+    }
+    
+    if (isInput) {
+        // restore prior selection
+        elem.setSelectionRange(origSelectionStart, origSelectionEnd);
+    } else {
+        // clear temporary content
+        target.textContent = "";
+    }
+    return succeed;
+}
+</script>
+                            </div>
+                            </div>
+                         </div>
+                        <img src="images/2021-07-18_10.11.43.png" alt="">
+                    </li>
+                    
+                    <li class="third">
+                        <div class="slider-text-wrapper"> 
+                            <div class="container">                              
+                                <div class="big">Omnicraft Network</div>          
+                                <div class="small">Entra Subito!</div>
+                                <a href="#modalita" class="middle btn btn-white">CLICCA QUI</a>
+                             </div>
+                        </div>
+                        <img src="images/2021-07-22_12.42.35.png" alt="">
+                    </li>
+                </ul>
+            </div>
+        </section>
+          <!-- End Slider  -->
+
+
+  <!--Start Features-->
+  <section  id="about" class="section">
+       <div class="container">
+           <div class="row">
+              
+              <!-- Features Icon-->
+              <div class="col-md-4">
+                  <div class="features-icon-box">
+                  
+                      <div class="features-icon">
+                        <i class="fa fa-shield"></i>
+                      </div>
+                      
+                      <div class="features-info">
+                         <h4>SICURO</h4>
+                         <p>Lo staff si impegna tutti i giorni a rendere il server un posto sicuro e
+                        piacevole da giocare, inoltre abbiamo la possibilità per gli utenti premium di bloccare il proprio account
+                        in modo tale da tenere alla larga le falle di sicurezza</p>
+                      </div>
+                  </div>
+              </div>
+ 
+               <!-- Features Icon-->
+              <div class="col-md-4">
+                  <div class="features-icon-box">
+                  
+                      <div class="features-icon">
+                        <i class="fa fa-plus"></i>
+                      </div>
+                      
+                      <div class="features-info">
+                         <h4>IN CONTINUA ESPANSIONE</h4>
+                         <p>Il nostro server aggiunge nuove modalità ogni settimana rimani aggiornato nel server discord per tutte le novità!</p>
+                      </div>
+                  </div>
+              </div>
+
+               <!-- Features Icon-->
+              <div class="col-md-4">
+                  <div class="features-icon-box">
+                  
+                      <div class="features-icon">
+                        <i class="fa fa-user-plus"></i>
+                      </div>
+                      
+                      <div class="features-info">
+                         <h4>PARTNERSHIPS APERTE</h4>
+                         <p>Tutta la community di Omnicraft Network è in continua evoluzione grazie alle partnerships di numerosi utenti che possiedono server discord, Scopri di più</p>
+                      </div>
+                  </div>
+              </div>
+ 
+               <!-- Features Icon-->
+              <div class="col-md-4">
+                  <div class="features-icon-box">
+                  
+                      <div class="features-icon">
+                        <i class="fa fa-compass"></i>
+                      </div>
+                      
+                      <div class="features-info">
+                         <h4>Semplice e intuitivo</h4>
+                         <p>Il nostro motto è creare cose semplici e intuitive anche per chi è alle prime armi, ma abbiamo cose stupefacenti anche per i veterani</p>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- Features Icon-->
+              <div class="col-md-4">
+                  <div class="features-icon-box">
+                  
+                      <div class="features-icon">
+                        <i class="fa fa-trophy"></i>
+                      </div>
+                      
+                      <div class="features-info">
+                         <h4>TORNEI A PREMI</h4>
+                         <p>Lo staff organizza attrazioni e tornei allettanti e molto redditizi, rimani aggiornato su discord!</p>
+                      </div>
+                  </div>
+              </div>
+
+              <!-- Features Icon-->
+              <div class="col-md-4">
+                  <div class="features-icon-box">
+                  
+                      <div class="features-icon">
+                      <i class="fa fa-gift"></i>
+                      </div>
+                      
+                      <div class="features-info">
+                         <h4>GIVAWAYS</h4>
+                         <p>Ogni tanto potrebbero apparire degli annunci selvatici in mezzo all'erba alta contenenti sorprese e givaways per gli utenti, un affare da nulla!</p>
+                      </div>
+                  </div>
+              </div>
+
+              
+           </div> <!-- /.row-->
+       </div> <!-- /.container-->
+  </section> 
+  <!--End Features-->
+
+ 
+  <!-- Start Facts-->
+  <section id="facts" class="section parallax">
+    <div class="overlay"></div>
+       <div class="container">
+           <div class="row">
+                  
+                <!-- Start Item-->
+                <div class="col-md-3 col-sm-6 facts-box margin-bottom-30">
+                    <span><i class="fa fa-users"></i></span>
+                    <h3>23</h3>
+                    <span>UTENTI REGISTRATI</span>
+                </div>
+                <!-- End Item-->
+ 
+                 <!-- Start Item-->
+                <div class="col-md-3 col-sm-6 facts-box margin-bottom-30">
+                 <span><i class="fa fa-bomb"></i></span>
+                    <h3>9+</h3>
+                    <span>Modalità</span>
+                </div>
+                <!-- End Item-->
+
+                 <!-- Start Item-->
+                <div class="col-md-3 col-sm-6 facts-box margin-bottom-30">
+                 <span><i class="icon-target"></i></span>
+                    <h3>8</h3>
+                    <span>Utenti bannati</span>
+                </div>
+                <!-- End Item-->
+
+                 <!-- Start Item-->
+                <div class="col-md-3 col-sm-6 facts-box margin-bottom-30">
+                 <span><i class="icon-trophy"></i></span>
+                    <h3>2</h3>
+                    <span>TORNEI ORGANIZZATI</span>
+                </div>
+                <!-- End Item-->
+
+             </div> <!-- /.row -->
+       </div> <!-- /.container -->
+  </section>
+  <!--End Facts-->
+
+  
+  <!--Start Section-->
+ <section class="section" id="modalita">
+      <div class="container">
+          <div class="row"> 
+                <div class="col-md-12">
+					<div class="content-tab-1">
+						<ul class="nav">
+							<li class="active">
+								<a aria-expanded="true" href="#tab-content-1" data-toggle="tab">
+								<h4>Vanilla</h4>
+								</a>
+								<div class="tab-arrow">
+								</div>
+							</li>
+                            
+							  <li>
+								<a aria-expanded="true" href="#tab-content-2" data-toggle="tab">
+								<h4>KitPvP</h4>
+								</a>
+								<div class="tab-arrow">
+								</div>
+							</li>
+                            
+							<li>
+								<a aria-expanded="true" href="#tab-content-3" data-toggle="tab">
+								<h4>THE BRIDGE</h4>
+								</a>
+								<div class="tab-arrow">
+								</div>
+							</li>
+						<div class="tab-content-main">
+								<div class="container">
+									<div class="tab-content">
+										<div class="tab-pane active in" id="tab-content-1">
+											
+                                           <!-- Features Icon-->	
+                                            <div class="col-md-6 margin-bottom-30">
+                                                <div class="tab1-features">
+                                                    <div class="icon"> <i class="fa fa-euro"></i></i> </div>
+                                                    <div class="info">
+                                                        <h4>SHOP QUANDO E DOVE VUOI</h4>
+                                                        <p>Omnicraft offre a tutti la possibilità di aprire un'inventario magico che ti permette di vendere e comprare ciò che ti serve</p>
+                                                    </div>
+                                                </div>
+                                                
+                                                <div class="tab1-features">
+                                                    <div class="icon"> <i class="fa fa-shield"></i> </div>
+                                                    <div class="info">
+                                                        <h4>CLAIM DELLE ZONE PRIVATE</h4>
+                                                        <p>Nel caso tu avessi una casa, (scusate il gioco di parole :D) potrai proteggere quella tua zona di terra! </p>
+                                                    </div>
+                                                </div>
+                                              
+                                                <div class="tab1-features">
+                                                    <div class="icon"> <i class="fa fa-fighter-jet"></i></div>
+                                                    <div class="info">
+                                                        <h4>PVP ATTIVABILE</h4>
+                                                        <p>Nel caso tu fossi debole e non voglia combattere contro i giocatori questo è ciò che fa al caso tuo! </p>
+                                                    </div>
+                                                </div>
+                                                
+                                            </div>
+                                            <!--End features Icon-->
+                                            
+                                           
+                                          <!--  Start Carousel-->
+                                          <div class="col-md-6">
+                                              <div class="tab-carousel">
+                                                    <div class="item"><img src="images/2021-07-25_09.50.20.png" alt=""></div>
+                                                    <div class="item"><img src="images/2021-07-25_09.51.34.png" alt=""></div>
+                                                    <div class="item"><img src="images/2021-07-25_09.52.42.png" alt=""></div>						 
+                                              </div>
+                                          </div>
+                                          <!-- End Carousel-->                                            
+                                            
+										</div>
+                                       <!-- End Tab content 1-->
+                                        
+                                        
+                                       <!-- Start Tab content 2-->
+										<div class="tab-pane" id="tab-content-2">
+											 
+                                            <div class="col-md-4">
+                                                 <div class="tab2-services-box">
+                                                     <div class="media">
+                                                         <img src="images/2021-07-25_10.24.24.png"  alt="services"/>
+                                                     </div>
+                                                     
+                                                     <div class="services-info">
+                                                         <h4>NEGOZIO</h4>
+                                                         <p>Proprio per accendere la competizione abbiamo pensato che chi ha più abilità nel combattere non è sempre il più forte, abbiamo allestito il negozio così che anche i giocatori alle prime armi possano trasformarsi in un vero e proprio pericolo per i veterani.</p>
+                                                     </div>
+                                                     
+                                                 </div>
+                                            </div>
+                                            
+                                           <div class="col-md-4">
+                                                 <div class="tab2-services-box">
+                                                     <div class="media">
+                                                         <img src="images/2021-07-25_10.29.35.png"  alt="services"/>
+                                                     </div>
+                                                     
+                                                     <div class="services-info">
+                                                         <h4>FABBRO</h4>
+                                                         <p>Nella remota possibilità che la tua armatura si ammacchi o prenda qualche danno passa dal fabbro, te la riparerà per un prezzo praticamente regalato.</p>
+                                                     </div>
+                                                     
+                                                 </div>
+                                            </div>
+                                            
+                                            <div class="col-md-4">
+                                                 <div class="tab2-services-box">
+                                                     <div class="media">
+                                                         <img src="images/2021-07-25_10.32.52.png"  alt="services"/>
+                                                     </div>
+                                                     
+                                                     <div class="services-info">
+                                                         <h4>CRATES</h4>
+                                                         <p>Esistono delle chiavi magiche che puoi vincere durante i tornei e che danno dei premi davvero ammalianti per chiunque</p>
+                                                     </div>
+                                                     
+                                                 </div>
+                                            </div> 
+                                            	
+										</div>
+                                        
+                                        
+										<div class="tab-pane" id="tab-content-3">
+                                                
+                                       <div class="features-tab3">
+                                        
+                                            <!--Start Features Left-->
+                                            <div class="col-md-4">
+                                                <div class="features-left m-bot-30">
+                                                        <!--Features Item #1-->
+                                                        <div class="features-item">
+                                                            <div class="features-icon"> <i class="fa fa-crosshairs"></i> </div>
+                                                            <div class="features-info">
+                                                               <h4>KNOCKBACK ADATTIVO</h4>
+                                                               <p>Il contraccolpo di ogni spada/freccia è adattivo in base alle volte di quando il giocatore è stato colpito</p>
+                                                            </div>
+                                                        </div>
+                                                        
+                                                        <!--Features Item #2-->
+                                                        <div class="features-item">
+                                                            <div class="features-icon"> <i class="fa fa-arrows"></i> </div>
+                                                            <div class="features-info">
+                                                               <h4>Duelli 1v1</h4>
+                                                               <p>Duelli 1v1 all'ultima caduta</p>
+                                                            </div>
+                                                        </div>
+                                    
+                                                        <!--Features Item #3-->
+                                                        <div class="features-item">
+                                                            <div class="features-icon"> <i class="fa fa-share-square"></i> </div>
+                                                            <div class="features-info">
+                                                               <h4>Inviti agli altri</h4>
+                                                               <p>Con la nuova funzione dei party puoi decidere quando e con chi duellare</p>
+                                                            </div>
+                                                        </div>
+                                                        
+                                                    </div>
+                                                 </div>
+                                           <!--End Features Left--> 
+                                           
+                                           <!--Start Features Image-->
+                                           <div class="col-md-4 hidden-xs m-bot-30">
+                                                <img src="images/device.png" alt="Features Image" />
+                                           </div>
+                                           <!--End Features Image-->
+                                           
+                                           <!--Start Features Right-->
+                                           <div class="col-md-4">
+                                               <div class="features-right m-bot-30">
+                                                 <!--Features Item #1-->
+                                                <div class="features-item">
+                                                    <div class="features-icon"> <i class="fa fa-cube"></i> </div>
+                                                    <div class="features-info">
+                                                       <h4>1 Blocco 1000 Battaglie Epiche</h4>
+                                                       <p>Un ponte che unisce due nemici giurati mille battaglie ti attendono entra subito!</p>
+                                                    </div>
+                                                </div>
+                                
+                                                <!--Features Item #2-->
+                                                <div class="features-item">
+                                                    <div class="features-icon"> <i class="fa fa-search-plus"></i> </div>
+                                                    <div class="features-info">
+                                                       <h4>Facile ed intuitivo</h4>
+                                                       <p>Tutti i giocatori dal più esperto al novizio sapranno sicuramente come avviare un duello e battersi fino all'ultimo goal</p>
+                                                    </div>
+                                                </div>
+                                
+                                                <!--Features Item #3-->
+                                                <div class="features-item">
+                                                    <div class="features-icon"> <i class="fa fa-send-o"></i> </div>
+                                                    <div class="features-info">
+                                                       <h4>Adatto a tutti</h4>
+                                                       <p>Chi ha un computer meno performante si troverà sicuramente bene e senza la minima ombra di lag nè scatti nel gioco</p>
+                                                    </div>
+                                                </div>
+                                                  
+                                               </div>
+                                           </div>
+                                           <!--End Features Right -->
+                                        </div> 
+                                                
+									</div>
+                                        
+										<div class="tab-pane" id="tab-content-4">
+												
+											<div class="tab-content-4">
+                                                
+                                                <div class="col-md-3">
+                                                    <div class="tab4-services-box">
+                                                        <div class="icon"><i class="fa fa-bolt"></i> </div>
+                                                        <div class="info">
+                                                            <h4>Simple and Clean Codes</h4>
+                                                            <p>Vivamus a placerat ante. Duis vulputate nibh sit amet augue vehicula, mattis
+viverra purus tristique.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+
+
+                                                <div class="col-md-3">
+                                                    <div class="tab4-services-box">
+                                                        <div class="icon"><i class="fa fa-fire"></i> </div>
+                                                        <div class="info">
+                                                            <h4>Responsive Layout Design</h4>
+                                                            <p>Vivamus a placerat ante. Duis vulputate nibh sit amet augue vehicula, mattis
+viverra purus tristique.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-3">
+                                                    <div class="tab4-services-box">
+                                                        <div class="icon"><i class="fa fa-chain"></i> </div>
+                                                        <div class="info">
+                                                            <h4>Unlimited Support</h4>
+                                                            <p>Vivamus a placerat ante. Duis vulputate nibh sit amet augue vehicula, mattis
+viverra purus tristique.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-md-3">
+                                                    <div class="tab4-services-box">
+                                                        <div class="icon"><i class="fa fa-shopping-cart"></i> </div>
+                                                        <div class="info">
+                                                            <h4>multipurpose theme</h4>
+                                                            <p>Vivamus a placerat ante. Duis vulputate nibh sit amet augue vehicula, mattis
+viverra purus tristique.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            
+                                            </div>	
+                                                
+										</div>
+                                        
+                                        
+										<div class="tab-pane" id="tab-content-5">
+										    
+                                            <div class="tab-content-5">
+                                                
+                                                <div class="col-md-6">
+                                                     <div class="core-features">
+                                                       
+                                                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur euismod enim a metus adipiscing aliquam. Vestibulum in vestibulum lorem. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur euismod enim a metus adipiscing aliquam. Vestibulum in vestibulum lorem. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur euismod enim a metus adipiscing.</p>
+                                                         
+                                                   <ul class="list">
+                                                        <li>Font-Awesome Integration</li>
+                                                        <li>Multiple unique designs</li>
+                                                        <li>Clean coded, responsive and multipurpose</li>
+                                                        <li>Pages valid on w3c.</li>
+                                                        <li>Well documented.</li>
+                                                        <li>Easy to  customization.</li>
+                                                    </ul>
+                                                         
+                                               </div>
+                                                </div>
+                                                
+                                                
+                                                <div class="col-md-6">
+                                                    <div class="devices-image">
+                                                        <img src="images/device-desktop.png" alt=""/>
+                                                    </div>
+                                                </div>
+                                                
+                                            </div>
+                                            
+										</div>
+                                        
+									</div>
+								</div>
+						  </div>
+                        <!--/.tab-content-main-->  
+					</div>
+				</div>
+              
+            </div> <!--/.row-->  
+      </div> <!--/.container-->
+  </section>
+  <!--End Section--> 
+    <!--Start Skills-->
+  <section  id="skills" class="section parallax">
+       <div class="overlay"></div>
+       <div class="container">
+           <div class="row">
+                    
+             <div class="title-box text-center white">
+                <h2 class="title">STATISTICHE</h2>
+             </div>
+              
+                 <!--Skill #1-->
+                <div class="col-sm-3 col-md-3 col-lg-3 pie-chart-main">
+                    <span class="pie-chart " data-percent="78.2">
+                        <span class="percent"></span>
+                    </span>
+                    <h4>UPTIME</h4>
+                    <p>Tempo in cui il server è stato online</p>
+                </div>
+                
+                <!--Skill #2-->
+                <div class="col-sm-3 col-md-3 col-lg-3 pie-chart-main">
+                    <span class="pie-chart" data-percent="22">
+                        <span class="percent"></span>
+                    </span>
+                    <h4>Downtime</h4>
+                    <p>Tempo in cui il server è stato offline</p>
+                </div>
+                
+                <!--Skill #3-->
+                <div class="col-sm-3 col-md-3 col-lg-3 pie-chart-main">
+                    <span class="pie-chart " data-percent="5">
+                        <span class="percent"></span>
+                    </span>
+                    <h4>LAG</h4>
+                    <p>Tempo in cui il server impiega a rispondere</p>
+                </div>
+                
+                <!--Skill #4-->
+                <div class="col-sm-3 col-md-3 col-lg-3 pie-chart-main">
+                    <span class="pie-chart" data-percent="95">
+                        <span class="percent"></span>
+                    </span>
+                    <h4>UTENTI SODDISFATTI</h4>
+                    <p>Percentuale degli utenti SODDISFATTI</p>
+                </div>
+
+            
+           </div> <!-- /.row-->
+       </div> <!-- /.container-->
+  </section> 
+  <!--End Skills--> 
+     <!--Start Why Choose us-->
+  <section id="why-choose" class="section">
+       <div class="container">
+           <div class="row">
+           
+                 <div class="title-box text-center">
+                    <h2 class="title">Perchè scegliere noi</h2>
+                 </div>
+              
+              <!--start tabs-->
+              <div class="col-md-6">
+                  <div class="tabs tabs-main">
+					<ul class="nav nav-tabs">
+					  <li class="active"><a href="#one" data-toggle="tab">INTUITIVO</a></li>
+					  <li><a href="#two" data-toggle="tab">RAPIDO</a></li>
+					  <li><a href="#three" data-toggle="tab">PERFORMANTE</a></li>
+					</ul>
+					<div class="tab-content">
+
+						<!--Start Tab Item #1 -->
+						<div class="tab-pane in active" id="one">
+							<p>
+								Nel nostro server tutto è semplice ed intuitivo così da far divertire anche i novellini. Decine di tutorial su come giocare e divertirsi tutti insieme sono presenti in tutte le modalità a colpo d'occhio. 
+							</p>
+						</div>
+						<!-- End Tab -->
+
+						<!--Start Tab Item #2 -->
+						<div class="tab-pane" id="two">
+							<p>
+								Omnicraft è pensato per tutto, compresi i computer meno performanti di altri perciò si impegna nel adottare metodi basilari e di ottima estetica, elementi presenti nel gioco e facili da elaborare.
+							</p>
+						</div>
+						<!-- End Tab -->
+
+						<!--Start Tab Item #3 -->
+						<div class="tab-pane" id="three">
+							<p>
+								Omnicraft è stato sottoposto a dozzine di stress-test ogni giorno e non si è mai discostato dai 20 TPS (Ticks-Per-Secondo) in modo tale da creare un'esperienza di gioco immersiva.
+							</p>
+						</div>
+						<!-- End Tab -->
+
+					</div>
+				</div>
+              </div>
+             <!-- End Tabs-->
+            
+            <!--Start Accordion-->
+            <div class="col-md-6">
+               <div class="panel-group accordion-main" id="accordion">
+                       <!--About accordion #1-->
+				       <div class="panel">
+                           <div class="panel-heading collapsed" data-toggle="collapse"
+                            data-parent="#accordion" data-target="#collapseOne">
+                          <h6 class="panel-title accordion-toggle">
+                              Ottima Qualità
+                          </h6>
+                        </div>
+					<div id="collapseOne" class="panel-collapse collapse">
+                            <div class="panel-body">
+                                <p>
+                                    Omnicraft Network rende ogni minuto di gioco un'esperienza di gioco più unica che rara per il suo ottimo hosting ultra performante
+                            </p>
+                                
+                        </div>
+					</div>
+				  </div>
+                  
+                  <!--About accordion #2-->
+				  <div class="panel">
+                       <div class="panel-heading collapsed" data-toggle="collapse"
+                        data-parent="#accordion" data-target="#collapseTwo">
+                      <h6 class="panel-title accordion-toggle">
+                          Infrastruttura Custom
+                      </h6>
+                       </div>
+					<div id="collapseTwo" class="panel-collapse collapse">
+                            <div class="panel-body">
+                                <p>
+                                    Tutte le nostre modalità sono programmate su un'Infrastruttura completamente personalizzata: plugin, software, gestione dei permessi...
+                            </p>
+                        </div>
+					</div>
+				  </div>
+
+                 <!--About accordion #3-->
+				  <div class="panel">
+                      <div class="panel-heading collapsed" data-toggle="collapse"
+                            data-parent="#accordion" data-target="#collapseThree">
+                          <h6 class="panel-title accordion-toggle">
+                              Autosufficiente
+                          </h6>
+                        </div>
+					<div id="collapseThree" class="panel-collapse collapse">
+                            <div class="panel-body">
+                                <p>
+                                    Omnicraft offre l'esperienza di gioco migliore in circolazione in quanto Autosufficiente
+                            </p>
+                                
+                        </div>
+					</div>
+				  </div>
+
+                <!--About accordion #4-->
+				 <div class="panel">
+                     <div class="panel-heading collapsed" data-toggle="collapse"
+                            data-parent="#accordion" data-target="#collapseFour">
+                          <h6 class="panel-title accordion-toggle">
+                              Adattivo
+                          </h6>
+                        </div>
+					<div id="collapseFour" class="panel-collapse collapse">
+                            <div class="panel-body">
+                                <p>
+                                    Omnicraft è creato per tutti i tipi di utenti e si adatta in base alle sue abilità, ad esempio i più nuovi livelleranno le loro abilità nel vanilla più velocemente rispetto ad un veterano.
+                            </p>
+                        </div>
+					</div>
+				  </div>
+				</div>
+            </div>
+            <!--End Accordion-->
+              
+           </div> <!--/.row-->
+       </div> <!--/.container-->
+  </section>
+  <!--End Why Choose us-->
+
+ 
+    <!--Start video-->
+  <section id="video" class="section parallax">
+        <div class="overlay"></div>
+       <div class="container">
+           <div class="row">
+           
+                 <div class="title-box text-center white">
+                    <h2 class="title">TRAILER UFFICIALE</h2>
+                 </div>
+             
+             <div class="col-md-6">
+                 <div class="video-caption-main">
+                      <!--Video caption #1-->
+                      <div class="video-caption">
+                          <div class="video-icon">
+                              <i class="fa fa-briefcase"></i>
+                          </div>
+                          <div class="video-caption-info">
+                              <h4>Guarda il breve video e nota come lavoriamo</h4>
+                          </div>
+                      </div>
+                      
+                       <!--Video caption #2-->
+                      <div class="video-caption">
+                          <div class="video-icon">
+                              <i class="fa fa-rocket"></i>
+                          </div>
+                          <div class="video-caption-info">
+                              <h4>Ottimizzare ciò che si ha</h4>
+                          </div>
+                      </div>
+
+                      <!--Video caption #3-->
+                      <div class="video-caption">
+                          <div class="video-icon">
+                              <i class="fa fa-cloud "></i>
+                          </div>
+                          <div class="video-caption-info">
+                              <h4>Puntare sempre più in alto</h4>
+                          </div>
+                      </div>
+                      
+                 </div>
+             </div>
+            <!-- End Video caption-->
+             
+            <div class="col-md-6">
+                <div class="play-video">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/1rhQgXW7_q8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div> 
+               
+           </div> <!-- /.row-->
+       </div> <!-- /.container-->
+  </section>
+  <!--End video-->
+
+
+   <!-- Start blog-->
+   <section id="blog" class="section">
+       <div class="container">
+           <div class="row">
+           
+                 <div class="title-box text-center">
+                    <h2 class="title">ULTIMO BLOG</h2>
+                 </div>
+                
+               <!-- Start Blog item #1-->
+               <div class="col-md-4">
+                   <div class="blog-post">
+                         <div class="post-media">
+							 <img src="images/Comingsoon.png" alt="">
+                         </div>
+                       <div class="post-desc">
+                           <h4>COMING SOON</h4>
+                           <h5>COMING SOON</h5>
+                           <p>COMING SOON</p>
+                            <a href="" class="btn btn-gray-border">COMING SOON</a>
+                       </div>
+                   </div>
+               </div>
+               
+               <!-- Start Blog item #2-->
+               <div class="col-md-4">
+                   <div class="blog-post">
+                         <div class="post-media">
+							 <img src="images/Comingsoon.png" alt="">
+                         </div>
+                       <div class="post-desc">
+                        <h4>COMING SOON</h4>
+                        <h5>COMING SOON</h5>
+                        <p>COMING SOON</p>
+                         <a href="" class="btn btn-gray-border">COMING SOON</a>
+                       </div>
+                   </div>
+               </div>
+               
+               <!-- Start Blog item #3-->
+               <div class="col-md-4">
+                   <div class="blog-post">
+                         <div class="post-media">
+							 <img src="images/Comingsoon.png" alt="">
+                         </div>
+                       <div class="post-desc">
+                        <h4>COMING SOON</h4>
+                        <h5>COMING SOON</h5>
+                        <p>COMING SOON</p>
+                         <a href="" class="btn btn-gray-border">COMING SOON</a>
+                       </div>
+                   </div>
+               </div>
+
+           </div> <!--/.row-->
+       </div> <!--/.container-->
+   </section>
+   <!-- End blog-->
+   
+ 
+  <!--Start Testimonial-->  
+  <section id="testimonials" class="section parallax">
+     <div class="overlay"></div>
+        <div class="container">
+              <div class="row">
+              
+                  	<div class="title-box text-center white">
+                        <h2 class="title">Cosa dicono gli utenti</h2>
+                     </div>
+
+              
+                    <div class="col-md-10 col-md-offset-1">
+                        <div class="testimonials-carousel">
+                            <!--Start Testimonial item #1-->
+                            <div class="items">
+                                <div class="desc">È un network fatto bene.
+                                    Ceh cosa dovrei dire
+                                    Apparte il ritardo nel rispondermi al provino che vabbè chissene è bello come network e ha una bella organizzazione <br>
+                                    È un server fatto bene.</div>
+                                <img src="https://cdn.discordapp.com/avatars/833746148648943666/4bd56283c117b0501fc027a9a43af77d.png?size=128" class="testimonial-pic" alt="" />
+                                <div class="name">Fab3r</div>
+                            </div>
+                            
+                              <!--Start Testimonial item #2-->
+                            <div class="items">
+                                <div class="desc">Mi sono divertito molto nella modalità KitPvP, ha un sacco di funzioni. Purtoppo alcune anche a pagamento, ma vabbè ci sta</div>
+                                <img src="https://cdn.discordapp.com/avatars/838047674476658699/1e438d36364039e9b198e80d47f010f7.png?size=128" class="testimonial-pic" alt="testimonials" />
+                                <div class="name">Eleman_07</div>
+                            </div>
+                            
+                              <!--Start Testimonial item #3-->
+                            <div class="items">
+                                <div class="desc">A me piace moltissimo il vostro server :)
+                                    Solamente che ci sono un po di bug ma credo che voi li sistemerete subitissimo</div>
+                                <img src="https://cdn.discordapp.com/avatars/832513743120236544/78452799c356d71ca8c00af6cfa15367.png?size=128" class="testimonial-pic" alt="testimonials" />
+                                <div class="name">xXHackerpandaXx</div>
+                            </div>
+                        </div>
+                    </div>
+                </div> <!--/.row-->
+            </div> <!--/.container-->
+          </section>
+        <!--Start Testimonial-->
+  
+ 
+    <!--Start clients-->
+    <section id="clients" class="section">
+           <div class="container">
+               <div class="row">
+               
+            <div class="title-box text-center">
+                <h2 class="title">SPONSOR</h2>
+             </div>
+                
+                   <div class="clients-carousel">
+                   
+                       <!-- Clients Logo Item-->
+                        <div class="item">
+                            <a href="#">
+                                <figure>
+                                    <img src="https://static-cdn.jtvnw.net/jtv_user_pictures/952fcb7f-403f-4ade-bc5d-27a90c00834d-profile_image-150x150.png" alt="" />
+                                </figure>
+                            </a>
+                        </div>
+                        
+                       <!-- Clients Logo Item-->
+                        <div class="item">
+                            <a href="#">
+                                <figure>
+                                      <img src="https://static-cdn.jtvnw.net/jtv_user_pictures/9007ea77-ab43-46f4-b173-4eb532daab3d-profile_image-150x150.png" alt="" />
+                                </figure>
+                            </a>
+                        </div>
+                        
+                        <!-- Clients Logo Item-->
+                        <div class="item">
+                            <a href="#">
+                                <figure>
+                                      <img src="https://cdn.discordapp.com/icons/864889977787252756/3463110139cba9110a26863a4f59dc25.png" alt="" />
+                                </figure>
+                            </a>
+                        </div> 
+                        <!-- Clients Logo Item-->
+                        <div class="item">
+
+                            </a>
+                        </div>
+		         </div>
+               </div> <!--/.row-->
+         </div> <!--/.container-->
+    </section>
+   <!--End clients-->
+   
+   
+   <!--Start Contact-->
+   <section>
+    <div class="supportext"><h1>CONTATTACI</h1>
+    </div>
+       <div class="supportimg">
+    <img src="images/SERVERICON-2000x2000.png" alt="">
+</div>   
+    <div class="formemail">
+        
+      <form action="https://formspree.io/f/myylnlgl" method="POST" id="my-form">
+  
+        <div class="form-group">
+          <label for="firstName">Nome Completo</label>
+          <input type="text" id="firstName" name="firstName">
+        </div>
+  
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+        </div>
+  
+        <div class="form-group">
+          <label for="massage">Messaggio</label>
+          <textarea name="massage" id="massage" cols="30" rows="10"></textarea>
+        </div>
+  
+        <button type="submit">Invia
+                    </button>
+      </form>
+    </div>
+    <div id="status"></div>
+  </section>
+                   </form>
+               </div>
+              <!--End contact form-->
+              
+       </div> <!-- /.container-->
+   </section>
+   <!--End Contact-->
+   
+   
+   <!--Start Footer-->
+   <footer>
+       <div class="container">
+           <div class="row">
+               <!--Start copyright-->
+               <div class="col-md-6 col-sm-6 col-xs-6">
+                   <div class="copyright"><p>Copyright © 2021 Tutti i diritti riservati: <a href="www.omnicraft.it">Omnicraft Network</a>
+                 </p></div>
+               </div>
+               <!--End copyright-->
+               
+               <!--start social icons-->
+               <div class="col-md-6 col-sm-6 col-xs-6">
+                   <div class="social-icons">
+                       <ul>
+                       </ul>
+                    </div>
+               </div>
+               <!--End social icons-->
+           </div> <!-- /.row-->
+       </div> <!-- /.container-->
+   </footer>
+   <!--End Footer-->
+
+   <a href="#" class="scrollup"> <i class="fa fa-chevron-up"> </i> </a>
+
+    <!--Plugins-->
+	<script type="text/javascript" src="js/jquery-1.11.1.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script> 
+    <script type="text/javascript" src="js/owl-carousel/owl.carousel.js"></script>
+    <script type="text/javascript" src="js/jquery.flexslider-min.js"></script>
+    <script type="text/javascript" src="js/jquery.magnific-popup.min.js"></script>
+    <script type="text/javascript" src="js/easing.js"></script>
+    <script type="text/javascript" src="js/jquery.easypiechart.js"></script>
+    <script type="text/javascript" src="js/jquery.appear.js"></script>
+    <script type="text/javascript" src="js/jquery.parallax-1.1.3.js"></script>
+    <script type="text/javascript" src="js/jquery.mixitup.min.js"></script>
+    <script type="text/javascript" src="js/custom.js"></script>
+    
+ </body>
+</html>
